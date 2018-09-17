@@ -9,3 +9,6 @@ https://www.baeldung.com/hibernate-criteria-queries
 
 
 http://www.java2s.com/Code/Java/Hibernate/CriteriaOneToManyAssociationsCriteria.htm
+
+
+https://www.javacodegeeks.com/2015/02/jpa-tutorial.html
